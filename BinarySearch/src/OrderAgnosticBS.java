@@ -7,6 +7,8 @@ public class OrderAgnosticBS {
         System.out.println(ans);
     }
 
+    
+
     static int orderAgnosticBS(int[] arr, int target){
         int start = 0, end = arr.length - 1;
 
