@@ -1,43 +1,35 @@
-☕ Java DSA – Daily Practice
+# ☕ Java DSA | Daily Coding Practice
 
-Welcome to my Java Data Structures and Algorithms (DSA) repository!
+Welcome to my **Java Data Structures and Algorithms (DSA)** repository.
 
-This repository contains my daily coding practice, problem-solving approaches, and implementations of various DSA concepts using Java.
+This repository showcases my daily coding practice, algorithm implementations, and problem-solving journey using Java. I am continuously improving my programming skills while preparing for technical interviews and campus placements.
 
-I am building strong problem-solving skills and preparing for technical interviews and campus placements by consistently practicing DSA.
+## 🎯 Learning Objectives
 
-🎯 Objectives
+- Enhance problem-solving and logical thinking.
+- Develop a strong understanding of Data Structures and Algorithms.
+- Practice coding problems consistently.
+- Prepare for technical interviews and campus placements.
+- Improve code efficiency and optimization skills.
 
-Strengthen problem-solving skills using Java.
+## 💻 Tech Stack
 
-Master Data Structures and Algorithms.
+- **Programming Language:** Java
+- **IDE:** IntelliJ IDEA / VS Code
+- **Version Control:** Git & GitHub
 
-Practice coding problems regularly.
+## 📈 Practice & Progress
 
-Prepare for technical interviews and campus placements.
+I consistently upload my Java DSA solutions to this repository.
 
-Maintain consistency in daily coding practice.
+Each commit reflects my learning progress, coding practice, and continuous improvement in algorithmic problem-solving.
 
-🛠️ Technologies Used
+## 🚀 Career Objective
 
-Language: Java
+To become a proficient software engineer with strong DSA fundamentals, efficient problem-solving abilities, and the skills required to tackle real-world technical challenges.
 
-IDE: IntelliJ IDEA / VS Code
+> "Small progress every day leads to big results."
 
-Version Control: Git & GitHub
+## ⭐ Support
 
-📅 Daily Coding Practice
-
-I regularly push my Java DSA solutions to this repository.
-
-Each commit represents my learning progress, practice, and improvement in problem-solving.
-
-🚀 My Goal
-
-To become a skilled software engineer with strong DSA fundamentals and the ability to solve complex coding problems efficiently.
-
-Consistency is the key to mastering DSA.
-
-"Small progress every day leads to big results."
-
-⭐ If you find this repository useful, feel free to explore it!
+Feel free to explore this repository and follow my journey of learning and mastering DSA.
