@@ -1,0 +1,17 @@
+# Java compiled files
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build output
+out/
+
+# VS Code
+.vscode/
+
+# Nested project configuration
+**/.idea/
+**/*.iml
+**/.gitignore
